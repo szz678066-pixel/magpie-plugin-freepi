@@ -1,6 +1,6 @@
 {
   "name": "magpie-plugin-freepi",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "FreePi（freepi.ai）Magpie 供应商插件：GitHub 设备码/浏览器 Connect 登录、广告曝光上报、动态模型目录与每日额度展示",
   "type": "module",
   "main": "./index.mjs",
